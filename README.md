@@ -2,9 +2,9 @@
 
 **여러 Codex 프로젝트의 진행 상태를 모아 보고, 선택한 작업을 원래 대화에서 이어가는 운영 도구**
 
-![AI Workflow Atlas라는 초기 이름으로 실행한 Windows 프로젝트 현황 화면](assets/product.png)
+![Workflow Atlas의 프로젝트별 상태와 검증 진행률 및 개발 현황 메뉴](assets/product.png)
 
-*초기 버전인 AI Workflow Atlas의 프로젝트 목록입니다. 실행 중, 완료, 미연결 상태를 한 화면에서 확인할 수 있습니다.*
+*12월 16일 Windows 실행본의 프로젝트 현황입니다. 캡처 환경에서는 Codex 원본이 연결되지 않아 7개 프로젝트 모두 확인 대기로 표시됩니다.*
 
 ## 작업 상태 조회와 중단 후 재개
 
